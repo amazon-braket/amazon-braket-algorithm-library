@@ -1,5 +1,11 @@
 # Changelog
 
+## v1.8.1 (2026-12-07)
+
+### Bug Fixes and Other Changes
+
+ * Fix quantum phase estimation when precision qubit is 0
+
 ## v1.8.0.post0 (2026-11-23)
 
 ### Documentation Changes
